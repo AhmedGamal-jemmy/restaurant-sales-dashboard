@@ -1,6 +1,6 @@
 # Restaurant Sales Dashboard — Power BI
 
-An end-to-end sales dashboard for a restaurant: menu performance, orders, customers and operations, built in Power BI from a raw Excel dataset.
+An end-to-end (dynamic) sales dashboard for a restaurant: menu performance, orders, customers and operations, built in Power BI from a raw Excel dataset.
 
 ## What it answers
 
@@ -54,6 +54,10 @@ What-if analysis on revenue, profit, cost and nutrition.
 ## Data model and DAX
 
 The report is built on a related data model with DAX measures rather than a single flat table.
+
+## Data cleaning
+
+The source data went through a cleaning step before modelling, so the measures are built on consistent names, types and categories.
 
 ## Files
 
