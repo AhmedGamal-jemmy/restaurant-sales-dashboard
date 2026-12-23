@@ -1,0 +1,42 @@
+# Restaurant Sales Dashboard — Power BI
+
+An end-to-end sales dashboard for a restaurant: menu performance, orders, customers and operations, built in Power BI from a raw Excel dataset.
+
+![Overview](images/overview.png)
+
+## What it answers
+
+- Which dishes sell most, and where the revenue comes from
+- How orders and average order value move day to day and month to month
+- Who the repeat customers are and what they are worth
+- How revenue, profit and cost react to changes in price, quantity and customers
+
+## Pages
+
+1. **Overview** — revenue, profit, margin, top dishes, daily revenue
+2. **Orders** — average order value, monthly revenue trend, items sold
+3. **Customers** — revenue by membership tier, cohorts, top customers, CLV
+4. **Operations** — what-if analysis on revenue, profit, cost and nutrition
+
+## Key figures
+
+| Metric | Value |
+| --- | --- |
+| Revenue | 91.28K |
+| Profit | 73.46K |
+| Profit margin | 80.48% |
+| Items sold | 582 |
+| Orders | 96 |
+| Customers | 200 |
+| Repeat rate | 29% |
+
+## Built with
+
+- **Power BI Desktop** — data model, DAX measures, report design
+- **Excel** — source data
+- **Photoshop and Illustrator** — visual assets
+
+## Files
+
+- `images/` — the four page screenshots
+- `dashboard.pdf` — full export
