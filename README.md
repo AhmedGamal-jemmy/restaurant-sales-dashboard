@@ -2,8 +2,6 @@
 
 An end-to-end sales dashboard for a restaurant: menu performance, orders, customers and operations, built in Power BI from a raw Excel dataset.
 
-![Overview](images/overview.png)
-
 ## What it answers
 
 - Which dishes sell most, and where the revenue comes from
@@ -11,12 +9,29 @@ An end-to-end sales dashboard for a restaurant: menu performance, orders, custom
 - Who the repeat customers are and what they are worth
 - How revenue, profit and cost react to changes in price, quantity and customers
 
-## Pages
+## Overview
 
-1. **Overview** — revenue, profit, margin, top dishes, daily revenue
-2. **Orders** — average order value, monthly revenue trend, items sold
-3. **Customers** — revenue by membership tier, cohorts, top customers, CLV
-4. **Operations** — what-if analysis on revenue, profit, cost and nutrition
+Revenue, profit, margin, top dishes and daily revenue.
+
+![Overview](images/overview.png)
+
+## Orders
+
+Average order value, monthly revenue trend and items sold.
+
+![Orders](images/orders.png)
+
+## Customers
+
+Revenue by membership tier, cohorts, top customers and CLV.
+
+![Customers](images/customers.png)
+
+## Operations
+
+What-if analysis on revenue, profit, cost and nutrition.
+
+![Operations](images/operations.png)
 
 ## Key figures
 
